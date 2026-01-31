@@ -43,7 +43,7 @@ export default function HomePage() {
                 width="100%"
                 // poster="/videos/poster.jpg" // optional
               >
-                <source src="/vid.mp4" type="video/mp4" />
+                <source src={"https://youtu.be/UJDpNBHVTJM"} type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </span>
