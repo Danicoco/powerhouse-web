@@ -1,17 +1,11 @@
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+
 export default function HomePage() {
   return (
     <main className="font-[Inter,system-ui,sans-serif] text-gray-900">
       {/* Navigation */}
-      <header className="bg-[var(--primary)] text-white">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <h1 className="text-xl font-bold">PH9</h1>
-          <nav className="space-x-6 text-sm">
-            <a href="#about" className="hover:text-[var(--gold)]">About Us</a>
-            <a href="#faq" className="hover:text-[var(--gold)]">FAQ</a>
-            <a href="#contact" className="hover:text-[var(--gold)]">Contact Us</a>
-          </nav>
-        </div>
-      </header>
+      <Navbar />
 
       {/* Hero Section */}
       <section className="bg-[var(--primary-dark)] text-white">
@@ -21,8 +15,9 @@ export default function HomePage() {
               Winners Without Losers.
             </h2>
             <p className="text-lg text-gray-200 mb-8">
-              PH9 is a transparent, technology-driven participation platform where every engagement creates lasting value.
-              One identity. One lifetime record. Structured opportunities.
+              PH9 is a transparent, technology-driven participation platform
+              where every engagement creates lasting value. One identity. One
+              lifetime record. Structured opportunities.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -41,7 +36,17 @@ export default function HomePage() {
           </div>
 
           <div className="bg-[var(--primary-light)] rounded-2xl h-80 flex items-center justify-center text-gray-200">
-            <span className="text-sm">App Preview Placeholder</span>
+            <span className="text-sm">
+              <video
+                controls
+                preload="metadata"
+                width="100%"
+                // poster="/videos/poster.jpg" // optional
+              >
+                <source src="/vid.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </span>
           </div>
         </div>
       </section>
@@ -49,7 +54,9 @@ export default function HomePage() {
       {/* Value Proposition */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-6">
-          <h3 className="text-3xl font-bold text-center mb-12">Why PH9 Exists</h3>
+          <h3 className="text-3xl font-bold text-center mb-12">
+            Why PH9 Exists
+          </h3>
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
@@ -65,7 +72,10 @@ export default function HomePage() {
                 text: "Participation is never wasted. Your PH9 ID unlocks loyalty, access, and ecosystem benefits over time.",
               },
             ].map((item) => (
-              <div key={item.title} className="bg-white p-8 rounded-2xl shadow-sm">
+              <div
+                key={item.title}
+                className="bg-white p-8 rounded-2xl shadow-sm"
+              >
                 <h4 className="font-semibold text-lg mb-3">{item.title}</h4>
                 <p className="text-sm text-gray-600">{item.text}</p>
               </div>
@@ -76,34 +86,45 @@ export default function HomePage() {
 
       {/* About Us */}
       <section id="about" className="py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-6 text-center">
-          <h3 className="text-3xl font-bold mb-6">About PH9</h3>
-          <p className="text-lg text-gray-600">
-            PH9 (PowerHouse9ja) is built to redefine participation. We combine technology, fairness,
-            and long-term thinking to create a trusted ecosystem where engagement always matters.
-          </p>
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section id="faq" className="py-20 bg-gray-50">
         <div className="max-w-5xl mx-auto px-6">
-          <h3 className="text-3xl font-bold text-center mb-12">
-            Frequently Asked Questions
-          </h3>
-          <div className="space-y-6">
-            <FAQ
-              question="Is PH9 gambling?"
-              answer="No. PH9 does not involve betting, cash rewards, or financial returns."
-            />
-            <FAQ
-              question="Can I win more than one house?"
-              answer="No. PH9 enforces a strict one-house-per-person lifetime rule."
-            />
-            <FAQ
-              question="What happens if I’m not selected?"
-              answer="Your participation is retained, and your PH9 ID continues to unlock future benefits."
-            />
+          <h3 className="text-3xl font-bold mb-6">About PH9</h3>
+          <div>
+            <p>
+              PH9 is a digital platform built to create engaging, transparent,
+              and well-structured participation experiences for Nigerians
+              everywhere.
+            </p>
+
+            <p className="mt-5">
+              We designed PH9 to be simple, intuitive, and mobile-first, making
+              it easy for users to participate from anywhere in the world.
+              Through a secure ticket-based system, PH9 enables access to
+              curated participation events that are thoughtfully organized and
+              responsibly managed.
+            </p>
+
+            <p className="mt-5">
+              Our platform emphasizes fairness, accountability, and user trust.
+              Every process on PH9 is system-driven, verifiable, and designed to
+              ensure a smooth and reliable experience for all participants.
+            </p>
+
+            <p className="mt-5">
+              PH9 operates through affiliated entities: POWERHOUSE9JA LTD
+              (Nigeria) serves as the primary operating company, overseeing
+              platform operations and program management.
+            </p>
+
+            <p className="mt-5">
+              POWERHOUSE9JA LLC (USA) supports international distribution and
+              acts as the platform publisher for global app marketplaces.
+            </p>
+
+            <p className="mt-5">
+              At PH9, our mission is to connect Nigerians across borders through
+              meaningful digital participation powered by technology,
+              transparency, and community.
+            </p>
           </div>
         </div>
       </section>
@@ -131,11 +152,7 @@ export default function HomePage() {
       </section>
 
       {/* Footer */}
-      <footer id="contact" className="bg-[var(--primary-dark)] text-gray-300 py-10">
-        <div className="max-w-7xl mx-auto px-6 text-center text-sm">
-          <p>© 2026 PH9 – PowerHouse9ja. All rights reserved.</p>
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }
