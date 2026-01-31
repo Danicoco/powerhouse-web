@@ -35,7 +35,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="bg-[var(--primary-light)] rounded-2xl h-80 flex items-center justify-center text-gray-200">
+          <div className="rounded-2xl h-80 flex items-center justify-center text-gray-200">
             <span className="text-sm">
               <iframe width="560" height="315" src="https://www.youtube.com/embed/UJDpNBHVTJM?si=Fzr-DXz8dipGOc-b" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
             </span>
